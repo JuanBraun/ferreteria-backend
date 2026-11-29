@@ -6,6 +6,13 @@ El sistema provee una API RESTful modular bajo el prefijo `/api/v1` que permite 
 
 ---
 
+## Despliegue en Producción
+
+* **Frontend (Vercel):** https://ferreteria-fronted-ts6q.vercel.app
+* **Backend API (Render):** https://ferreteria-backend-4p18.onrender.com
+
+---
+
 ## Tecnologías utilizadas
 
 - **Node.js** – Entorno de ejecución en servidor.
